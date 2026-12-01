@@ -156,3 +156,8 @@ footer a{color:#fff}
 .ml-box{flex:1;min-width:280px;max-width:460px}
 .ml-embedded{min-height:60px}
 .cta-box .shop-link{margin-top:14px;font-size:14px}
+
+/* Logo */
+.logo{display:flex;align-items:center;gap:10px}
+.logo-mark{width:46px;height:46px;border-radius:10px;object-fit:cover;box-shadow:0 2px 8px rgba(46,50,41,.15)}
+.foot-logo{width:120px;border-radius:14px;display:block;margin-bottom:6px}
