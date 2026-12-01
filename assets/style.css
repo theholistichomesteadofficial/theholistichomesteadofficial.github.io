@@ -151,3 +151,8 @@ footer a{color:#fff}
 .fl{display:grid;grid-template-columns:1fr 1fr;gap:6px 30px}
 .fl a{text-decoration:none}
 .legal{width:100%;border-top:1px solid #4a4d44;padding-top:20px;font-size:12px;opacity:.8}
+
+/* MailerLite form */
+.ml-box{flex:1;min-width:280px;max-width:460px}
+.ml-embedded{min-height:60px}
+.cta-box .shop-link{margin-top:14px;font-size:14px}
